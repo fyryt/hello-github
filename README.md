@@ -20,3 +20,4 @@ python3 greet.py 小明
 - [x] git add / commit
 - [x] git checkout -b
 - [x] git push
+我在手机里改的
