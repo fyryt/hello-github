@@ -5,7 +5,7 @@
 ## 这个仓库有什么
 
 - `greet.py`：打印一句问候
-- `notes/`：随手记的命令笔记
+- `notes/notes.md`：常用命令和三个坑
 
 ## 用法
 
@@ -19,4 +19,4 @@ python3 greet.py 小明
 - [x] git init
 - [x] git add / commit
 - [x] git checkout -b
-- [ ] git push
+- [x] git push
