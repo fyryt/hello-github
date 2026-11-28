@@ -20,4 +20,5 @@ python3 greet.py 小明
 - [x] git add / commit
 - [x] git checkout -b
 - [x] git push
-我在手机里改的
+
+> 这一行是 2026-11-28 在手机 App 里直接改的。
