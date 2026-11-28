@@ -5,7 +5,7 @@ import sys
 
 
 def greet(name: str = "GitHub") -> str:
-    return f"你好，{name}！"
+    return f"你好，{name}！欢迎来到 GitHub。"
 
 
 if __name__ == "__main__":
