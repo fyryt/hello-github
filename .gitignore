@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器 / 系统
+.DS_Store
+.vscode/
+*.swp
+
+# 本地私密文件，永远不要提交
+.env
+token.txt

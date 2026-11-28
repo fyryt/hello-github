@@ -1,0 +1,22 @@
+# hello-github
+
+我的第一个 GitHub 仓库，用来跑通「改 → 存 → 推」的闭环。
+
+## 这个仓库有什么
+
+- `greet.py`：打印一句问候
+- `notes/`：随手记的命令笔记
+
+## 用法
+
+```bash
+python3 greet.py
+python3 greet.py 小明
+```
+
+## 我练习过的命令
+
+- [x] git init
+- [x] git add / commit
+- [x] git checkout -b
+- [ ] git push
