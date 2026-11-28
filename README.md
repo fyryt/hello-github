@@ -1,5 +1,7 @@
 # hello-github
 
+![test](https://github.com/fyryt/hello-github/actions/workflows/test.yml/badge.svg)
+
 我的第一个 GitHub 仓库，用来跑通「改 → 存 → 推」的闭环。
 
 ## 这个仓库有什么
